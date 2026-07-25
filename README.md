@@ -6,7 +6,7 @@ Built entirely with free/open tools — no paid API keys required.
 
 ## Problem it solves
 
-Banks receive complaints across branch, call center, net banking, and mobile app channels. RBI mandates a resolution turnaround (typically 30 days, tighter internally for fraud). Manually reading and routing each complaint to the right department is slow and error-prone at volume. This API automates classification + routing + SLA tracking so the grievance cell can focus on resolution, not triage.
+Banks receive complaints across branch, call center, net banking, and mobile app channels. RBI mandates a resolution turnaround (typically 30 days, tighter internally for fraud). Manually reading and routing each complaint to the right department is slow and error-prone at volume. This API automates classification + routing + SLA tracking so the grievance cell can focus on resolution, not triage
 
 ## Architecture
 
